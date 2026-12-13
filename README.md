@@ -6,9 +6,9 @@ If you're looking at my GitHub likely the most important thing I can tell you is
 
 "I can do all things through Christ who strengthens me" - Philippians 4:13
 
-IntrepidAlex: https://intrepidbird.me 
-
 Alex Sheng: https://alexsheng348.github.io
+
+IntrepidAlex: https://intrepidbird.me 
 
 PHS Math Team: https://phsmt.org
 
